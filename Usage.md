@@ -55,3 +55,48 @@ String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
 //returns Username as String
 String username = UUIDAPI.getUsernameDatabase(uuid);
 ```
+
+
+## Get UUID
+
+### getUUID()
+Loads Data if Mojang-Servers online from Mojang-Servers. If the servers offline, the data will be loaded from the Database.
+Returns if no Data could be found `null`.
+
+**Note**: The Data from the Cache will be used! If you dont want to use the Cache, use the getUUIDWithoutCache()-Method.
+
+```java
+String username = "YellowPhoenix18";
+String uuid = UUIDAPI.getUUID(username);
+```
+
+### getUUIDWithoutCache()
+Loads Data if Mojang-Servers online from Mojang-Servers. If the servers offline, the data will be loaded from the Database.
+Returns if no Data could be found `null`.
+
+**Note**: This Method dont save your Data to Cache, this may increase data usage!
+
+```java
+String username = "YellowPhoenix18";
+String uuid = UUIDAPI.getUUIDWithoutCache(username);
+```
+
+
+### getUUIDMojang()
+Loads Data directly from the Mojang-Servers.
+Returns `null` if they`re offline.
+
+```java
+String username = "YellowPhoenix18";
+String uuid = UUIDAPI.getUUIDMojang(username);
+```
+
+
+### getUUIDDatabase()
+Loads Data directly from the Database.
+Returns `null` if data can`t be resolved.
+
+```java
+String username = "YellowPhoenix18";
+String uuid = UUIDAPI.getUUIDDatabase(username);
+```
