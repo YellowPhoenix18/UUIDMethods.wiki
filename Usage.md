@@ -57,6 +57,18 @@ String username = UUIDAPI.getUsernameDatabase(uuid);
 ```
 
 
+### getUsernameLocal()
+Loads Data directly from the local storage.yml.
+Returns `null` if data can`t be resolved.
+
+```java
+//uuid as String
+String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
+//returns Username as String
+String username = UUIDAPI.getUsernameLocal(uuid);
+```
+
+
 ## Get UUID
 
 ### getUUID()
@@ -99,4 +111,14 @@ Returns `null` if data can`t be resolved.
 ```java
 String username = "YellowPhoenix18";
 String uuid = UUIDAPI.getUUIDDatabase(username);
+```
+
+
+### getUUIDLocal()
+Loads Data directly from the local storage.yml.
+Returns `null` if data can`t be resolved.
+
+```java
+String username = "YellowPhoenix18";
+String uuid = UUIDAPI.getUUIDLocal(username);
 ```
