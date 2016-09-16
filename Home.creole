@@ -3,4 +3,4 @@ Welcome to the UUIDMethods wiki!
 
 * [[About|https://github.com/YellowPhoenix18/UUIDMethods/wiki/About]] - Why use UUIDMethods?
 * [[Usage|https://github.com/YellowPhoenix18/UUIDMethods/wiki/Usage]] - Implementing UUIDMethods into your plugin
-* [[FAQ|https://github.com/YellowPhoenix18/UUIDMethods/wiki/Usage]] - Frequently asked questions
+* [[FAQ|https://github.com/YellowPhoenix18/UUIDMethods/wiki/FAQ]] - Frequently asked questions
