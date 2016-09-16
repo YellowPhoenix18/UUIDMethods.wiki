@@ -1,5 +1,5 @@
 Welcome to the UUIDMethods wiki!
 
 
-* * * About - Why use UUIDMethods?
-* * * Usage - Implementing UUIDMethods into your plugin
+* About - Why use UUIDMethods?
+* Usage - Implementing UUIDMethods into your plugin
