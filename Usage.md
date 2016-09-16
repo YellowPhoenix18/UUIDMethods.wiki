@@ -12,11 +12,9 @@ Returns if no Data could be found `null`.
 
 **Note**: The Data from the Cache will be used! If you dont want to use the Cache, use the getUsernameWithoutCache()-Method.
 
-```//uuid as String```
-
-```String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";```
-
-```//returns Username as String```
-
-```String username = UUIDAPI.getUsername(uuid);```
-
+```java
+//uuid as String
+String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
+//returns Username as String
+String username = UUIDAPI.getUsername(uuid);
+```
