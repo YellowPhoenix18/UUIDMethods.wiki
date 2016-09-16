@@ -31,3 +31,27 @@ String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
 //returns Username as String
 String username = UUIDAPI.getUsernameWithoutCache(uuid);
 ```
+
+
+### getUsernameMojang()
+Loads Data directly from the Mojang-Servers.
+Returns `null` if they`re offline.
+
+```java
+//uuid as String
+String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
+//returns Username as String
+String username = UUIDAPI.getUsernameMojang(uuid);
+```
+
+
+### getUsernameDatabase()
+Loads Data directly from the Database.
+Returns `null` if data can`t be resolved.
+
+```java
+//uuid as String
+String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
+//returns Username as String
+String username = UUIDAPI.getUsernameDatabase(uuid);
+```
