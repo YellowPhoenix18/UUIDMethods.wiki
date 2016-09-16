@@ -18,3 +18,16 @@ String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
 //returns Username as String
 String username = UUIDAPI.getUsername(uuid);
 ```
+
+### getUsernameWithoutCache()
+Loads Data if Mojang-Servers online from Mojang-Servers. If the servers offline, the data will be loaded from the Database.
+Returns if no Data could be found `null`.
+
+**Note**: This Method dont save your Data to Cache, this may increase data usage!
+
+```java
+//uuid as String
+String uuid = "988b7701-b82d-453f-8d5f-21519788ad70";
+//returns Username as String
+String username = UUIDAPI.getUsernameWithoutCache(uuid);
+```
